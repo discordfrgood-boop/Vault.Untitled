@@ -1,3 +1,13 @@
+-- Code Protected By LuaVanguard Private (By Zexon)
+--[[
+skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid
+skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid
+skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid
+skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid
+skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid
+skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid skid
+--]]
+
 local _0x91 = {
     "104/291/116/116/803/112/115/477",
     "58/47/900/47/99/100/110/46",
